@@ -1,0 +1,4 @@
+[project]
+name = "xunas"
+version = "0.1.0"
+description = "xunas: compact sql utility for explain scan (python)"
